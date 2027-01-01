@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Prince Kumar 👋
 
-<!--
-**princekumar365days-design/princekumar365days-design** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Artificial Intelligence student at Muhammad Ali Jinnah University.
 
-Here are some ideas to get you started:
+## 🌱 Currently learning
+- C++
+- HTML & CSS
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 My project
+**Aura & Adorn**: an e-commerce website for jewellery, nails and bracelets.
+
+## 🎯 Goal
+To build strong programming skills and explore the field of AI.
